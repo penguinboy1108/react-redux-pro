@@ -1,70 +1,90 @@
-# Getting Started with Create React App
+# React Redux Practice Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React frontend practice project focused on modern state management with Redux Toolkit, API calls, and component-based UI development.
 
-## Available Scripts
+This repository is part of my frontend learning and portfolio work. It demonstrates experience with React 18, Redux Toolkit, React Redux, Axios, and the standard React testing stack.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Project purpose
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The goal of this project is to practise building a maintainable React application with centralised state management and API-driven UI behaviour.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+It is useful as a small portfolio example for showing:
 
-### `npm test`
+- React component structure
+- Redux Toolkit setup and state flow
+- Async data fetching with Axios
+- Frontend project organisation
+- Basic testing setup through the React Testing Library ecosystem
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Tech stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React 18**
+- **Redux Toolkit**
+- **React Redux**
+- **Axios**
+- **Create React App**
+- **React Testing Library**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Getting started
 
-### `npm run eject`
+### 1. Install dependencies
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 2. Run locally
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The app will run at:
 
-## Learn More
+```text
+http://localhost:3000
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 3. Run tests
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm test
+```
 
-### Code Splitting
+### 4. Build for production
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm run build
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## What this project demonstrates
 
-### Making a Progressive Web App
+- Building frontend features with React components
+- Managing shared application state with Redux Toolkit
+- Connecting UI behaviour to asynchronous API requests
+- Structuring a React project for readability and future extension
+- Working with common frontend development scripts and tooling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## Portfolio relevance
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Although this is a practice project, it supports my broader software engineering profile by showing hands-on frontend experience. This complements my backend and AI automation work, especially for projects that need review portals, dashboards, correction tools, or human-in-the-loop interfaces.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Future improvements
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Add clearer feature documentation and screenshots
+- Add more meaningful unit and integration tests
+- Improve error/loading states
+- Refactor repeated UI logic into reusable components
+- Add TypeScript migration as a future enhancement
